@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <canvas id="fx"></canvas>
+
+  <!-- 0. Opening gift -->
+  <div id="gate">
+    <p class="gate-small">Someone made something for you</p>
+    <button id="gift" aria-label="Open your gift">
+      <span class="lid"><span class="bow"></span></span>
+      <span class="box"></span>
+    </button>
+    <p class="gate-hint">Tap the gift 🎀</p>
+  </div>
+
+  <button id="musicBtn" aria-label="Play or pause music" hidden>♫</button>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="bouquet left"></div>
+      <div class="bouquet right"></div>
+      <svg class="butterfly b1" viewBox="0 0 80 68" aria-hidden="true"><g><path d="M40 34C28 2 4 4 8 24c2 12 18 14 32 10C20 36 14 52 26 60c10 6 14-12 14-26z"/><path d="M40 34C52 2 76 4 72 24c-2 12-18 14-32 10 20 2 26 18 14 26-10 6-14-12-14-26z"/></g><rect x="38" y="20" width="4" height="30" rx="2"/></svg>
+      <svg class="butterfly b2" viewBox="0 0 80 68" aria-hidden="true"><g><path d="M40 34C28 2 4 4 8 24c2 12 18 14 32 10C20 36 14 52 26 60c10 6 14-12 14-26z"/><path d="M40 34C52 2 76 4 72 24c-2 12-18 14-32 10 20 2 26 18 14 26-10 6-14-12-14-26z"/></g><rect x="38" y="20" width="4" height="30" rx="2"/></svg>
+      <p class="eyebrow" id="dateLine"></p>
+      <h1>Happy Birthday<br><span id="herName"></span></h1>
+      <p class="typed" id="typed"></p>
+      <a href="#calSec" class="btn">Your surprise starts here ↓</a>
+    </section>
+
+    <!-- Calendar -->
+    <section id="calSec" class="reveal">
+      <h2>The best day of the year</h2>
+      <div class="calendar">
+        <span class="tape"></span>
+        <h3 id="calTitle"></h3>
+        <div id="calGrid"></div>
+        <p class="calNote">♥ the day my favourite person was born</p>
+      </div>
+    </section>
+
+    <!-- 2. Cake -->
+    <section id="cakeSec" class="reveal">
+      <h2>Make a wish</h2>
+      <p class="sub" id="cakeHint">Close your eyes, wish, then tap each candle to blow it out</p>
+      <div class="cake">
+        <div class="candles" id="candles"></div>
+        <div class="tier t1"><i></i></div>
+        <div class="tier t2"><i></i></div>
+        <div class="tier t3"><i></i></div>
+        <div class="plate"></div>
+      </div>
+      <button class="btn ghost" id="relight" hidden>Light them again</button>
+    </section>
+
+    <!-- 3. Balloons -->
+    <section class="reveal">
+      <h2>Pop the balloons</h2>
+      <p class="sub">Each one is hiding something I love about you</p>
+      <div id="balloons"></div>
+      <p id="reason" aria-live="polite">&nbsp;</p>
+    </section>
+
+    <!-- 5. Photos -->
+    <section class="reveal">
+      <h2>Little moments</h2>
+      <div id="photos"></div>
+    </section>
+
+    <!-- 6. Envelope -->
+    <section class="reveal" id="letterSec">
+      <h2>One last thing…</h2>
+      <p class="sub">I wrote this only for you</p>
+      <button id="envelope" aria-label="Open the letter">
+        <span class="env-back"></span>
+        <span class="paper">For you ♥</span>
+        <span class="env-front"></span>
+        <span class="flap"></span>
+        <span class="seal">♥</span>
+      </button>
+      <p class="tap">Click to open</p>
+    </section>
+
+    <!-- Finale -->
+    <footer id="finale">
+      <h2 id="finaleTitle"></h2>
+      <p>Here's to every laugh, adventure and quiet moment ahead of us.</p>
+      <div id="meadow" aria-hidden="true"></div>
+    </footer>
+  </main>
+
+  <div id="modal" hidden>
+    <article class="letter" role="dialog" aria-modal="true">
+      <button id="close" aria-label="Close letter">×</button>
+      <h3 id="letterTitle"></h3>
+      <p id="letterBody"></p>
+      <p class="sign" id="letterSign"></p>
+    </article>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
