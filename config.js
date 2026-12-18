@@ -1,15 +1,15 @@
 // ✏️ CHANGE ONLY THIS FILE to make the website yours.
 const CONFIG = {
-  herName: "My Love",
-  yourName: "Yours, always",
-  birthdayDate: "January 1st · your day ✨",
+  herName: "Ruhi",
+  yourName: "Yours always, Siyam",
+  birthdayDate: "January 1st · many many happy returns of the day ✨",
   calendarYear: 2027,
 
   // Lines that type themselves under the title
   typedLines: [
     "Another year of you being wonderful.",
     "The world got luckier the day you arrived.",
-    "I made this little corner just for you."
+    "Especially me, for being blessed with a best friend like you."
   ],
 
   candleCount: 5,
@@ -36,8 +36,8 @@ const CONFIG = {
   // Leave empty to use the built-in music box "Happy Birthday".
   musicFile: "",
 
-  letterTitle: "Dear My Love,",
-  letter: `Happy birthday!
+  letterTitle: "Dear MoonBird,",
+  letter: `Happy Happy Happiest birthday!
 
 Write your wish here. You can use many lines,
 and leave an empty line between paragraphs.
