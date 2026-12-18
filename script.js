@@ -27,7 +27,7 @@ function flower(parent, x, height, color, delay = 0) {
 document.querySelectorAll('.bouquet').forEach(b => {
   for (let i = 0; i < 9; i++) flower(b, `${rand(0, 80)}%`, rand(90, 240), pick(COLORS), rand(0, 1.5));
 });
-$('#finaleTitle').textContent = `Happy Birthday, ${CONFIG.herName}`;
+$('#finaleTitle').textContent = `Happy Birthday, Once again.`;
 const meadowCount = Math.max(9, Math.floor(innerWidth / 70));
 for (let i = 0; i < meadowCount; i++)
   flower($('#meadow'), `${i * 100 / meadowCount}%`, rand(80, 160), pick(COLORS), rand(0, 1.5));

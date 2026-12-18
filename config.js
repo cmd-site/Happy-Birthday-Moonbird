@@ -27,9 +27,9 @@ const CONFIG = {
   // Put your pictures in the "photos" folder, then write the names here.
   // Example: { src: "photos/1.jpg", caption: "Our first trip" }
   photos: [
-    { src: "", caption: "That smile" },
-    { src: "", caption: "Our favourite day" },
-    { src: "", caption: "More to come" }
+    { src: "photos/img1.jpg", caption: "Cutipie" },
+    { src: "photos/img2.jpeg", caption: "Princess" },
+    { src: "photos/img3.jpg", caption: "Queen" }
   ],
 
   // Optional: put a song in this folder and write "song.mp3".
