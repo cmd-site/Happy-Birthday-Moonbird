@@ -77,6 +77,5 @@ Onek kichu likhe felsi. Ekhane code kore lekha onek pain. R likhte parbo na. Tom
 
 
 Lastly, happy birthday once again, MoonBird! Lots of blessings and love on your special day. Future e tumi jekhanei thako, jevabei thako na keno, doa kori jeno shobshomoy bhalo thako, hashikhushi thako ar tomar shob shopno puron hoy. May Allah bless you with endless happiness, good health and keep that beautiful smile on your face forever. 
-And yes, birthday girl, ektu boro hoyecho bole eto mature hoye jaowar dorkar nei. Tomar ei paglamiguloi ami shobcheye beshi miss kori. No matter how old you get, you'll always be that picchi, vondo, jhograitta hashu apa to me. Thanks you for being in my life.
-LOVE YOU ALWAYS, BESTIEEE!💖`
+And yes, birthday girl, ektu boro hoyecho bole eto mature hoye jaowar dorkar nei. Tomar ei paglamiguloi ami shobcheye beshi miss kori. No matter how old you get, you'll always be that picchi, vondo, jhograitta hashu apa to me. Thank you for being in my life.💖`
 };
