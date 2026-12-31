@@ -27,8 +27,8 @@ const CONFIG = {
   // Example: { src: "photos/1.jpg", caption: "Our first trip" }
   photos: [
     { src: "photos/img1.jpg"},
-    { src: "photos/img2.jpeg"},
     { src: "photos/img5.png"},
+    { src: "photos/img2.jpeg"},
     { src: "photos/img4.jpg"},
     { src: "photos/img3.jpg"},
     { src: "photos/img6.png"},
@@ -61,7 +61,6 @@ const CONFIG = {
     "Queen",
     "Bestie",
     "Happiest Birthday",
-    "Love you 3000"
   ],
 
   // Optional: put a song in this folder and write "song.mp3".
@@ -71,11 +70,10 @@ const CONFIG = {
   letterTitle: "Dear MoonBird,",
   letter: `Happy Happy Happiest birthday!
 
-Dekhte dekhte aro ek bochor par hoye gelo. Picchi hashu apa theke buri hashu apa hoye jaccho. Ebar ki 20 hoba na? Hishab nei amar! Jaihok, jokhon first kotha hoyechilo tokhon 18 chila, ekhon 20. Er majhe amader friendship er-o 1 year+ hoye gelo. And honestly, it's one of the most precious things that has ever happened in my life. I feel truly blessed to have you as my best friend. Kokhono bhabini ekta random porichoy theke keu ekdin amar jiboner eto important ekta part hoye jabe.
-Last year's birthday theke aj porjonto, we've come a long way. Hashu apa-kauya kader theke aj bestie ar bestu! Er majhe je kotobar jhogra, ragaragi hoise tar kono hishab nei. Hoyto onek shomoy overreact kore felsi, rager mathay emon kichu bolechi ja tomake hurt koreche. I'm genuinely sorry for that. But trust me, my intention was never to hurt you. Sometimes words don't come out the way we actually feel. One thing that has never changed is how much I genuinely care about you. Only I know how much you mean to me. I wish you could understand how much I appreciate having you in my life. No matter where life takes us, you'll always be one of the most precious people in my life, and I'll always wish the very best for you. 
-Onek kichu likhe felsi. Ekhane code kore lekha onek pain. R likhte parbo na. Tomar moto ekta vondo'r jonno eto kichu type korsi, tar jonno proud feel howa uchit tomar!
+Dekhte dekhte aro ek bochor par hoye gelo. Picchi hashu apa theke buri hashu apa hoye jaccho. Ebar ki 20 hoba na? Hishab nei amar! Jaihok, jokhon first kotha hoyechilo tokhon 18 chila, ekhon 20. And honestly, it's one of the most precious things that has ever happened in my life.
+Last year's birthday theke aj porjonto, we've come a long way. Er majhe je kotobar jhogra, ragaragi hoise tar kono hishab nei. Kotodin kotha na bole chila pore abr rag vangano lagse. Hoyto onek shomoy overreact kore felsi, rager mathay emon kichu bolechi ja tomake hurt koreche, and I'm genuinely sorry for that. But trust me, my intention was never to hurt you. Sometimes words don't come out the way we actually feel. Only I know how much you mean to me. I wish you could understand how much I cared about you. You'll always be one of the most precious people in my life, and I'll always wish the very best for you.
 
-
-Lastly, happy birthday once again, MoonBird! Lots of blessings and love on your special day. Future e tumi jekhanei thako, jevabei thako na keno, doa kori jeno shobshomoy bhalo thako, hashikhushi thako ar tomar shob shopno puron hoy. May Allah bless you with endless happiness, good health and keep that beautiful smile on your face forever. 
-And yes, birthday girl, ektu boro hoyecho bole eto mature hoye jaowar dorkar nei. Tomar ei paglamiguloi ami shobcheye beshi miss kori. No matter how old you get, you'll always be that picchi, vondo, jhograitta hashu apa to me. Thank you for being in my life.💖`
+Lastly, happy birthday once again! Lots of blessings and love on your special day. Future e jekhanei thako, jevabei thako, doa kori jeno shobshomoy bhalo thako, hashikhushi thako. May Allah bless you with endless happiness, good health and keep that beautiful smile on your face forever. 
+And yes, birthday girl, ektu boro hoyechen bole eto bujhdar hoye jaoya lagbe na. Tomar ei paglamiguloi ami shobcheye beshi miss kori. No matter how old you get, you'll always be that picchi, vondo, jhograitta hashu apa to me. Thank you for being in my life.
+Onek kichu likhe felsi. Ekhane code kore lekha onek pain. R likhte parbo na. Tomar moto ekta vondo'r jonno eto kichu type korsi, tar jonno proud feel howa uchit tomar! `
 };

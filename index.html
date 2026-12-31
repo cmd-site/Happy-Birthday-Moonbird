@@ -127,9 +127,27 @@
   <div id="modal" hidden>
     <article class="letter" role="dialog" aria-modal="true">
       <button id="close" aria-label="Close letter">×</button>
-      <h3 id="letterTitle"></h3>
-      <p id="letterBody"></p>
-      <p class="sign" id="letterSign"></p>
+      <div class="book">
+        <!-- page 2 is underneath -->
+        <div class="page" id="page2">
+          <div class="page-scroll">
+            <p class="letterText" id="text2"></p>
+            <p class="sign" id="letterSign" hidden></p>
+          </div>
+        </div>
+        <!-- page 1 is on top and turns over like a book page -->
+        <div class="page" id="page1">
+          <div class="page-scroll">
+            <h3 id="letterTitle"></h3>
+            <p class="letterText" id="text1"></p>
+          </div>
+        </div>
+      </div>
+      <nav class="pager" aria-label="Letter pages">
+        <button type="button" id="prevPage">‹ Prev page</button>
+        <span id="pageNum"></span>
+        <button type="button" id="nextPage">Next page ›</button>
+      </nav>
     </article>
   </div>
 

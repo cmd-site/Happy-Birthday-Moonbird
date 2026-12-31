@@ -164,28 +164,76 @@ function typeLines(line = 0, i = 0, erasing = false) {
 const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('show')), { threshold: .15 });
 document.querySelectorAll('.reveal').forEach(s => io.observe(s));
 
-/* ---------- Envelope + letter ---------- */
-let typing, opening;
+/* ---------- Envelope + letter (2 pages) ---------- */
+// Cuts the letter into two pages at about `ratio`, on a sentence end if one is close.
+function splitLetter(text, ratio) {
+  const target = Math.round(text.length * ratio);
+  const nearest = re => [...text.matchAll(re)]
+    .map(m => m.index + m[0].length)
+    .sort((a, b) => Math.abs(a - target) - Math.abs(b - target))[0];
+  let cut = nearest(/[.!?]\s+/g);
+  if (cut === undefined || Math.abs(cut - target) > text.length * .1) cut = nearest(/\s+/g) ?? target;
+  return [text.slice(0, cut).trimEnd(), text.slice(cut).trimStart()];
+}
+
+let typing, opening, turning;
+const parts = splitLetter(CONFIG.letter, CONFIG.letterSplit || .65);
+const typed = [0, 0];                       // how many letters are already written on each page
+
+function typePage(n) {
+  clearInterval(typing);
+  const text = parts[n], out = $(`#text${n + 1}`), box = out.parentElement;
+  if (typed[n] >= text.length) return pageDone(n);
+  typing = setInterval(() => {
+    // follow the writing, unless the reader has scrolled up
+    const follow = box.scrollHeight - box.scrollTop - box.clientHeight < 48;
+    out.textContent = text.slice(0, ++typed[n]);
+    if (follow) box.scrollTop = box.scrollHeight;
+    if (typed[n] >= text.length) { clearInterval(typing); pageDone(n); }
+  }, 35);
+}
+function pageDone(n) {
+  if (n === 0) return $('#nextPage').classList.add('ready');   // wait for the tap
+  const box = $('#page2 .page-scroll');
+  $('#letterSign').hidden = false;
+  box.scrollTop = box.scrollHeight;
+}
+function showPage(n) {
+  $('#page1').classList.toggle('turned', n === 1);     // the page-turn animation
+  $('#page1').inert = n === 1;
+  $('#page2').inert = n === 0;
+  $('#prevPage').classList.toggle('ready', n === 1);
+  $('#nextPage').classList.toggle('ready', n === 0 && typed[0] >= parts[0].length);
+  $('#pageNum').textContent = `${n + 1} / 2`;
+}
+function stopWriting() { clearInterval(typing); clearTimeout(turning); }
+
+$('#nextPage').onclick = () => {
+  stopWriting();
+  showPage(1);
+  turning = setTimeout(typePage, 900, 1);   // start writing after the page has turned
+};
+$('#prevPage').onclick = () => { stopWriting(); showPage(0); };
+
 $('#envelope').onclick = () => {
   if (opening) return;
   opening = true;
   $('#envelope').classList.add('open');
-  setTimeout(() => {
+  turning = setTimeout(() => {
+    typed.fill(0);
+    $('#text1').textContent = $('#text2').textContent = '';
+    $('#letterSign').hidden = true;
+    showPage(0);
     $('#modal').hidden = false;
+    document.querySelectorAll('.page-scroll').forEach(b => b.scrollTop = 0);
     burst(innerWidth / 2, innerHeight / 3, 150);
-    let i = 0;
-    const body = $('#letterBody');
-    body.textContent = '';
-    typing = setInterval(() => {
-      body.textContent = CONFIG.letter.slice(0, ++i);
-      if (i >= CONFIG.letter.length) clearInterval(typing);
-    }, 35);
+    typePage(0);
     $('#close').focus();
   }, 1700);
 };
 function closeLetter() {
   if ($('#modal').hidden) return;
-  clearInterval(typing);
+  stopWriting();
   $('#modal').hidden = true;
   $('#envelope').classList.remove('open');
   opening = false;
