@@ -28,12 +28,13 @@ const CONFIG = {
   photos: [
     { src: "photos/img1.jpg"},
     { src: "photos/img2.jpeg"},
-    { src: "photos/img3.jpg"},
-    { src: "photos/img4.jpg"},
     { src: "photos/img5.png"},
+    { src: "photos/img4.jpg"},
+    { src: "photos/img3.jpg"},
     { src: "photos/img6.png"},
     { src: "photos/img7.jpeg"},
-    { src: "photos/img8.jpg"}
+    { src: "photos/img8.jpg"},
+    { src: "photos/img9.jpg"}
   ],
 
   // ---------- PAPER-CUT IMAGES ----------
@@ -59,6 +60,7 @@ const CONFIG = {
     "Happy birthday MoonBird",
     "Queen",
     "Bestie",
+    "Happiest Birthday",
     "Love you 3000"
   ],
 
