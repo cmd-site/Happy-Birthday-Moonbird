@@ -176,7 +176,7 @@
     $('#blow').hidden = true;
     const allOut = flames.length * 95 + 70 + BLOW_MS + 500;
     setTimeout(() => {
-      $('#cakeHint').textContent = `Yay! May every wish come true, ${CONFIG.herName} 🎉`;
+      $('#cakeHint').textContent = `Yay! May every wish come true, and give you everything you quietly wished for. 🎉`;
       $('#relight').hidden = false;
       [.2, .5, .8].forEach((x, k) => setTimeout(() => burst(innerWidth * x, innerHeight * .4, 120), k * 350));
     }, allOut);

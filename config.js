@@ -7,7 +7,7 @@ const CONFIG = {
 
   // Lines that type themselves under the title
   typedLines: [
-    "A year older, yet still the same old vondo, jhograitta and dakat Ruhi I've known since the very first day we met.",
+    "A year older, yet still the same old vondo, jhograitta Hashu apa I've known since the very first day we met.",
     "only growing crazier, more charming and more lovable with time.",
     "Honestly, life would be so much less fun, colourful and memorable without your endless drama and random paradayok moodswings.❤️"
   ],
